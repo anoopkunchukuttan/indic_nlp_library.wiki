@@ -1,6 +1,8 @@
-Welcome to the indic_nlp_library wiki!
+Welcome to the Indic NLP Library wiki!
 
-## Todo List 
+## Features Planned
+
+These are some of the enhancements we are planning to add in the near future
 
 - Unified Command line tool
 - Python installer package
@@ -9,5 +11,9 @@ Welcome to the indic_nlp_library wiki!
 - Basic sentence splitter
 - Move Indic resources to Git LFS
 - Update homepage with language code list
-- Make it simple to get started with configuration 
 
+## Features that could be incorporated sometime ...
+
+- POS tagger 
+- Phonetic similarity & alignment
+- NER
