@@ -4,8 +4,9 @@ Welcome to the Indic NLP Library wiki!
 
 These are some of the enhancements we are planning to add in the near future
 
-- Unified Command line tool
+- Documentation of library
 - Python installer package
+- Unified Command line tool
 - Brahminet Transliteration Web services interface
 - Shata-Anuvaadak Translation Web services interface
 - Basic sentence splitter
